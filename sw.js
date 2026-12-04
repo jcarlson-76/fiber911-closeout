@@ -1,5 +1,5 @@
 // Fiber911 Close Out — offline cache. Bump VERSION whenever you upload a new index.html.
-const VERSION = "closeout-v5";
+const VERSION = "closeout-v6";
 const LOCAL = ["./", "./index.html", "./manifest.json", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 const REMOTE = [
   "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
